@@ -1,0 +1,175 @@
+{
+  "name": "Jayendra Singh",
+  "headline": "Final-year B.Tech Computer Science student, backend and AI-enabled applications",
+  "summary": "Final-year B.Tech Computer Science student at GLA University (graduating June 2027), targeting Software Development Engineer roles in backend and AI-enabled applications. Built a Python LLM tool-calling coding agent that fixes bugs from plain-English descriptions, and a secured 15-endpoint Spring Boot REST API with JWT, 7 automated JUnit tests and SonarCloud analysis, with a focus on data privacy and secure API design.",
+  "contact": {
+    "email": "sjayayendra475@gmail.com",
+    "phone": "+91 9548364536",
+    "location": "Mathura, Uttar Pradesh, India",
+    "linkedin": "https://www.linkedin.com/in/jayendra-singh-576731288/",
+    "github": "https://github.com/jayendrasingh22",
+    "email_college": "jayendra.singh_cs.h23@gla.ac.in"
+  },
+  "target_roles": [
+    "Software Development Engineer (backend)",
+    "AI-enabled application development"
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "Python and AI": [
+      "Groq LLM API",
+      "LLM tool calling",
+      "CLI applications"
+    ],
+    "Backend": [
+      "Spring Boot",
+      "Spring Web",
+      "REST APIs",
+      "Spring Security",
+      "JWT",
+      "Swagger",
+      "SLF4J"
+    ],
+    "Messaging and caching": [
+      "Apache Kafka",
+      "Redis"
+    ],
+    "Databases": [
+      "MongoDB (Atlas)"
+    ],
+    "Core Java": [
+      "OOP",
+      "Collections Framework",
+      "Streams",
+      "Multithreading",
+      "Exception Handling"
+    ],
+    "Testing and quality": [
+      "JUnit",
+      "Mockito",
+      "SonarQube",
+      "Postman"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "Maven",
+      "IntelliJ IDEA"
+    ]
+  },
+  "education": [
+    {
+      "degree": "B.Tech, Computer Science",
+      "institution": "GLA University",
+      "location": "Mathura",
+      "period": "Expected June 2027",
+      "score": "CGPA 7.10"
+    },
+    {
+      "degree": "Class XII",
+      "institution": "SVDS School",
+      "location": "Iglas",
+      "period": "May 2023",
+      "score": "79.8%"
+    },
+    {
+      "degree": "Class X (CBSE)",
+      "institution": "PDDSVM",
+      "location": "Vrindavan",
+      "period": "May 2021",
+      "score": "82.5%"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Coding Agent",
+      "tech": [
+        "Python",
+        "Groq LLM API",
+        "Tool Calling",
+        "g++"
+      ],
+      "highlights": [
+        "Built a Python command-line coding agent, without agent frameworks, that takes a bug described in plain English and uses a Groq-hosted LLM with tool calling to locate and fix it in a C++ project.",
+        "Implemented three LLM-callable tools: search_files, search_in_file (with line numbers), and replace_line. Every tool call is printed at each step so the full agent flow is visible.",
+        "Added a verification loop that compiles and runs the code with g++ after each fix and asks the user to confirm. After three failed attempts it restores the original files and reports that it cannot solve the bug."
+      ],
+      "url": "https://github.com/jayendrasingh22/CodingAgent"
+    },
+    {
+      "name": "E2EE Journal Application",
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JWT",
+        "MongoDB Atlas",
+        "Redis",
+        "Kafka"
+      ],
+      "highlights": [
+        "Designed and built a REST API with 15 endpoints, using JWT login and Spring Security for authentication and authorization, with entries stored in MongoDB Atlas.",
+        "Applied end-to-end encryption concepts to protect journal entries, prioritising data privacy and secure API design.",
+        "Cached Weatherstack API responses in Redis to avoid repeat external calls. Moved weekly sentiment emails to an event-driven flow using a scheduler, Kafka (Confluent Cloud) and a listener consumer.",
+        "Wrote 7 automated JUnit tests, documented all endpoints with Swagger, and analysed the codebase with SonarCloud to find and fix issues."
+      ],
+      "url": "https://github.com/jayendrasingh22/Journal-App"
+    },
+    {
+      "name": "Emotion Recognition System",
+      "url": "https://github.com/jayendrasingh22/Emotion_recognistaion_system",
+      "tech": [],
+      "highlights": [
+        "Listed on GitHub. No further description is provided in the profile."
+      ]
+    },
+    {
+      "name": "Sentimental Analysis",
+      "url": "https://github.com/jayendrasingh22/Sentimental-analysis",
+      "tech": [],
+      "highlights": [
+        "Listed on GitHub. No further description is provided in the profile."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Java Training",
+      "organization": "BridgeLabz",
+      "period": "3rd year",
+      "highlights": [
+        "Practised core Java and object-oriented programming through hands-on exercises in the Core-Java, Java-Fundamental and OOPs modules.",
+        "Code is in the BridgeLabz-Training-3Y repository: https://github.com/jayendrasingh22/BridgeLabz-Training-3Y"
+      ]
+    }
+
+  ],
+  "certifications": [
+    
+    {
+      "name": "Certificate of Participation: Hackathon, Roboweek 3.0 (team Brijwasi Blasters)",
+      "issuer": "National Institute of Technology (NIT), Hamirpur",
+      "date": null
+    },
+    {
+      "name": "Certificate of Participation: RPC 2024",
+      "issuer": "Edulateral Foundation, Bangalore",
+      "date": "22 August 2024"
+    }
+  ],
+  "achievements": [
+    "Participated as part of team Brijwasi Blasters in the Hackathon of Roboweek 3.0, organised by NIT Hamirpur. Certificate of Participation on file.",
+    "Recognised with a Certificate of Participation at RPC 2024 (Bangalore, 22 August 2024) for a creative, innovative contribution to the event."
+  ],
+  "notes": [
+    "No full-time employment or internships are listed. Training programmes are listed under experience. If asked about work experience beyond these, say it is not in the profile and do not infer any.",
+    "Salary expectations, notice period, visa status, and relocation preferences are not listed in the profile.",
+    "The 'Emotion Recognition System' and 'Sentimental Analysis' projects are listed on GitHub only. Do not describe their technical details.",
+    "Gaps, for when asked about weaknesses: No full-time job or internship is listed; the BridgeLabz Java training is the only hands-on programme. Projects are student projects, with no production deployment or live users listed. HPC exposure is introductory. Cloud platforms, Docker, CI/CD, system design, and data structures and algorithms practice are not listed.",
+   "Growth: Currently studying a Generative AI course covering LLM fundamentals, prompt engineering, RAG, AI agents, LangGraph, MCP, guardrails and deployment."
+  ]
+}
