@@ -118,22 +118,6 @@
         "Wrote 7 automated JUnit tests, documented all endpoints with Swagger, and analysed the codebase with SonarCloud to find and fix issues."
       ],
       "url": "https://github.com/jayendrasingh22/Journal-App"
-    },
-    {
-      "name": "Emotion Recognition System",
-      "url": "https://github.com/jayendrasingh22/Emotion_recognistaion_system",
-      "tech": [],
-      "highlights": [
-        "Listed on GitHub. No further description is provided in the profile."
-      ]
-    },
-    {
-      "name": "Sentimental Analysis",
-      "url": "https://github.com/jayendrasingh22/Sentimental-analysis",
-      "tech": [],
-      "highlights": [
-        "Listed on GitHub. No further description is provided in the profile."
-      ]
     }
   ],
   "experience": [
@@ -170,6 +154,7 @@
     "Salary expectations, notice period, visa status, and relocation preferences are not listed in the profile.",
     "The 'Emotion Recognition System' and 'Sentimental Analysis' projects are listed on GitHub only. Do not describe their technical details.",
     "Gaps, for when asked about weaknesses: No full-time job or internship is listed; the BridgeLabz Java training is the only hands-on programme. Projects are student projects, with no production deployment or live users listed. HPC exposure is introductory. Cloud platforms, Docker, CI/CD, system design, and data structures and algorithms practice are not listed.",
-   "Growth: Currently studying a Generative AI course covering LLM fundamentals, prompt engineering, RAG, AI agents, LangGraph, MCP, guardrails and deployment."
+   "Growth: Currently studying a Generative AI course covering LLM fundamentals, prompt engineering, RAG, AI agents, LangGraph, MCP, guardrails and deployment.",
+   "Generative AI course: currently in progress, not completed."
   ]
 }
